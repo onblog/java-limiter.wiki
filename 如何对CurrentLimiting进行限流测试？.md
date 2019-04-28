@@ -1,5 +1,5 @@
 配置application文件
-```
+```properties
 current.limiting.enabled=true
 current.limiting.rule.qps=3
 current.limiting.rule.fail-fast=true
@@ -9,7 +9,7 @@ current.limiting.rule.overflow=false
 server.port=8080
 ```
 App.java
-```
+```java
 @SpringBootApplication
 @EnableScheduling
 @RestController
@@ -59,7 +59,7 @@ public class DemoApplication {
 }
 ```
 Maven
-```
+```xml
         <dependency>
             <groupId>cn.yueshutong</groupId>
             <artifactId>spring-boot-starter-current-limiting</artifactId>
