@@ -5,11 +5,7 @@
         <dependency>
             <groupId>cn.yueshutong</groupId>
             <artifactId>spring-boot-starter-current-limiting</artifactId>
-            <version>0.0.7.RELEASE</version>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <version>0.0.8.RELEASE</version>
         </dependency>
         <dependency>
             <groupId>org.jsoup</groupId>
