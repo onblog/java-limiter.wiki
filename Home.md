@@ -1,1 +1,1 @@
-Welcome to the spring-boot-starter-current-limiting wiki!
+Welcome to the SnowJean wiki!
